@@ -1,0 +1,25 @@
+/* PETROL & CORAL: approved colours, shared by all six layouts */
+:root{
+  --main:#123B4A; --deep:#0C2A36; --inner:#184A5B;
+  --acc:#FF8A5B; --acc-h:#FF7540; --acc-t:#B4441A; --acc-b:#DE5E2B;
+  --pale:#FFF0E9; --soft:#F4F6F7; --line:#E1E7EA;
+  --ink:#1B2B33; --mut:#5C6B73; --on:#DDE8EC;
+}
+*,*:before,*:after{box-sizing:border-box}*{margin:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font:400 17px/1.6 Poppins,system-ui,sans-serif;color:var(--ink);background:#fff;overflow-x:clip}
+a{color:inherit;text-decoration:none}ul,ol{list-style:none;padding:0}img,svg{display:block;max-width:100%}
+button,input,select,textarea{font:inherit;color:inherit}button{background:none;border:0;cursor:pointer;padding:0}
+h1,h2,h3{text-wrap:balance}p{text-wrap:pretty}
+:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.skip{position:fixed;left:12px;top:-80px;z-index:999;background:#fff;color:var(--ink);padding:12px 18px;border-radius:8px}.skip:focus{top:12px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 26px;border-radius:99px;background:var(--acc);color:var(--deep);font-weight:600;white-space:nowrap;transition:background .2s,transform .2s}
+.btn:hover{background:var(--acc-h)}.btn:active{transform:scale(.97)}
+.logo{display:inline-flex;align-items:center;gap:10px;font-size:21px;font-weight:700;letter-spacing:-.02em;white-space:nowrap}
+.logo i{width:28px;height:28px;border-radius:50% 50% 50% 6px;background:var(--acc);position:relative;flex:none}.logo i:after{content:"";position:absolute;inset:8px;border-radius:50%;background:var(--main)}
+.form{display:grid;grid-template-columns:1fr 1fr;gap:16px}.form label{display:grid;gap:6px;font-size:14px;font-weight:500;min-width:0}
+.form input,.form select,.form textarea{width:100%;min-height:50px;padding:11px 14px;border:1px solid color-mix(in srgb,currentColor 45%,transparent);border-radius:var(--fr,10px);background:var(--fbg,transparent);font-size:16px;font-weight:400}
+.form textarea{min-height:104px;resize:vertical}.form option{color:#111}.form .x{grid-column:1/-1}.form .btn{border:0;cursor:pointer}.form output{font-weight:500}.form output:empty{display:none}
+@media(max-width:600px){.form{grid-template-columns:1fr}body{font-size:16px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{animation:none!important;transition:none!important}}
