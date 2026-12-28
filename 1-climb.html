@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Your Brand | The Climb</title>
+<meta name="description" content="SEO, AI search and digital marketing services.">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/base.css">
+<style>
+h1,h2,h3{font-family:"Bricolage Grotesque",Poppins,sans-serif;font-weight:700;line-height:1.05;letter-spacing:-.025em}
+.w{width:min(1180px,100% - 48px);margin-inline:auto}
+.top{position:absolute;inset:0 0 auto;z-index:20;color:#fff}.top .w{display:flex;align-items:center;justify-content:space-between;height:92px}.top nav{display:flex;gap:34px;align-items:center;font-weight:500;font-size:16px}.top nav a:not(.btn){padding:10px 0;border-bottom:2px solid transparent}.top nav a:not(.btn):hover{border-color:var(--acc)}.top .btn{min-height:46px}.mb{display:none}
+.hero{position:relative;height:max(100svh,680px);max-height:1100px;overflow:hidden;background:linear-gradient(#0C2A36 0%,#123B4A 30%,#5E5A5C 52%,#DE7A54 68%,#FF9D74 78%);color:#fff}
+.scene{position:absolute;inset:-2% -2% 0;width:104%;height:103%;max-width:none}.scene g{will-change:transform}
+.hero .w{position:relative;z-index:3;padding-top:clamp(130px,19vh,210px)}
+.hero h1{font-size:clamp(44px,6.7vw,98px);max-width:6.6em}.hero p{max-width:27em;margin:24px 0 32px;font-size:19px;color:#EAF1F3}
+.route{stroke-dasharray:1;stroke-dashoffset:1;animation:dr 3.2s .5s ease-out forwards}@keyframes dr{to{stroke-dashoffset:0}}
+.flag{transform-origin:1108px 262px;animation:fl 3s ease-in-out infinite}@keyframes fl{50%{transform:skewY(7deg) scaleX(.93)}}
+.mist{animation:ms 26s ease-in-out infinite alternate}@keyframes ms{to{transform:translateX(130px)}}
+/* position gauge */
+.gauge{position:fixed;right:26px;top:50%;z-index:30;translate:0 -50%;height:300px;width:2px;background:color-mix(in srgb,var(--acc) 45%,transparent)}
+.gauge div{position:absolute;right:-9px;bottom:calc(var(--p,0)*100%);translate:0 50%;display:flex;align-items:center;gap:10px;background:var(--deep);color:#fff;border-radius:99px;padding:7px 9px 7px 15px;font-size:13px;white-space:nowrap;box-shadow:0 4px 16px #0c2a3650}.gauge b{font:700 20px "Bricolage Grotesque";color:var(--acc);min-width:2.2em;text-align:right;font-variant-numeric:tabular-nums}.gauge div:after{content:"";width:12px;height:12px;border-radius:50%;background:var(--acc)}
+.gauge.mv span{display:none}.gauge.mv div{padding-left:9px}
+/* trail */
+.trail{background:linear-gradient(#0C2A36,#123B4A 45%,#1D5568);color:#fff;padding:120px 0 150px;position:relative}
+.trail>.w>h2,.kit h2,.post h2,.ask h2{font-size:clamp(36px,4.6vw,66px);max-width:12em}
+.camps{position:relative;margin-top:70px}.camps>svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible;pointer-events:none;max-width:none}
+.camp{position:relative;width:42%;padding:26px 0 96px}.camp:nth-of-type(even){margin-left:58%}.camp:last-child{padding-bottom:0}
+.camp .tent{width:104px;height:70px;margin-bottom:18px}.camp h3{font-size:clamp(28px,3vw,44px)}.camp p{margin-top:12px;color:var(--on);max-width:25em}
+.camp .tent path{transition:fill .6s}.camp:not(.on) .lit{fill:#3B6677}
+/* kit */
+.kit{background:var(--pale);padding:130px 0}.kit .w{display:grid;grid-template-columns:1fr 1.5fr;gap:70px}.kit .side{position:sticky;top:60px;align-self:start}.kit .side p{margin:20px 0 28px;color:var(--mut);max-width:22em}
+.kit details{border-top:2px solid var(--main)}.kit details:last-child{border-bottom:2px solid var(--main)}.kit summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:20px;padding:22px 4px;font:700 clamp(26px,3.3vw,46px)/1.1 "Bricolage Grotesque";letter-spacing:-.025em;color:var(--main);transition:padding .25s,color .2s}.kit summary::-webkit-details-marker{display:none}.kit summary:hover,.kit [open] summary{color:var(--acc-t);padding-left:18px}
+.kit summary i{width:26px;height:26px;position:relative;flex:none}.kit summary i:before,.kit summary i:after{content:"";position:absolute;inset:11px 0;background:currentColor;border-radius:2px;transition:rotate .25s}.kit summary i:after{rotate:90deg}.kit [open] summary i:after{rotate:0deg}
+.kit .in{padding:0 60px 30px 18px}.kit .in h3{font-size:21px;letter-spacing:-.01em}.kit .in p{margin:8px 0 16px}.kit .in ul{display:flex;flex-wrap:wrap;gap:8px}.kit .in li{background:#fff;border-radius:8px;padding:6px 14px;font-size:15px}
+/* postcards */
+.post{padding:130px 0 150px;overflow:clip}.post .w>p{margin-top:16px;color:var(--mut);max-width:34em}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:34px;margin-top:64px}
+.card{background:#fff;padding:14px 14px 26px;border-radius:5px;box-shadow:0 2px 3px #0c2a3620,0 22px 44px #0c2a3626;rotate:-3deg;transition:rotate .35s,translate .35s}.card:nth-child(2){rotate:2deg;translate:0 34px}.card:nth-child(3){rotate:-1.2deg;translate:0 -8px}.card:hover{rotate:0deg;translate:0 -8px}.card svg{width:100%;border-radius:3px}.card h3{font-size:25px;margin:20px 10px 8px;color:var(--main)}.card p{margin:0 10px;color:var(--mut);font-size:16px}.card b{display:block;margin:14px 10px 0;font:700 40px/1 "Bricolage Grotesque";color:var(--acc-b)}
+.ask{background:var(--main);color:#fff;padding:130px 0}.ask dl{display:grid;grid-template-columns:1fr 1fr;gap:46px 70px;margin-top:56px}.ask dt{font:700 24px/1.2 "Bricolage Grotesque";color:var(--acc)}.ask dd{margin:10px 0 0;color:var(--on)}
+/* summit */
+.sum{position:relative;background:linear-gradient(#123B4A,#4F5D63 16%,#D97A58 42%,#FFB596 66%,#FFF0E9 90%);overflow:hidden;padding:130px 0 0}.sum .w{position:relative;z-index:3;display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:start}.sum h2{font-size:clamp(46px,6vw,88px);color:#fff}.sum .l p{color:var(--deep);font-weight:500;font-size:19px;margin-top:22px;max-width:22em}.sum form{background:#fff;border-radius:18px;padding:34px;box-shadow:0 30px 70px #0c2a3640}
+.sum .peak{width:100%;height:auto;min-height:320px;margin-top:-130px;position:relative;z-index:1}
+footer{background:var(--deep);color:var(--on);padding:40px 0 100px}footer .w{display:flex;flex-wrap:wrap;gap:18px 40px;align-items:center;justify-content:space-between;font-size:15px}footer .logo{color:#fff}
+@media(max-width:900px){
+ .mb{display:grid;place-items:center;min-height:46px;padding:0 20px;border-radius:99px;background:var(--acc);color:var(--deep);font-weight:600;position:relative;z-index:42}.top nav{position:fixed;inset:0;z-index:41;background:var(--deep);flex-direction:column;align-items:start;justify-content:center;gap:12px;padding:32px;font-size:28px;visibility:hidden;opacity:0;transition:opacity .2s,visibility .2s}.top nav.open{visibility:visible;opacity:1}.top .w{height:76px}
+ .hero .w{padding-top:112px}.hero p{font-size:17px}.gauge{height:0;width:0;top:auto;bottom:34px;right:20px;background:none}.gauge div{bottom:0}
+ .trail,.kit,.post,.ask{padding:84px 0}.camp,.camp:nth-of-type(even){width:auto;margin-left:64px;padding-bottom:64px}.kit .w,.sum .w,.ask dl{grid-template-columns:1fr;gap:40px}.kit .side{position:static}.kit .in{padding-right:0}.cards{grid-template-columns:1fr;gap:44px;max-width:420px}.card:nth-child(n){translate:0 0}.sum{padding-top:84px}.sum form{padding:22px}.sum .peak{margin-top:24px}}
+</style></head><body>
+<a class="skip" href="#kit">Skip to services</a>
+<header class="top"><div class="w"><a class="logo" href="#top"><i></i>Your Brand</a><button class="mb" data-menu="nav">Menu</button><nav id="nav"><a href="#trail">How we work</a><a href="#kit">Services</a><a href="#post">Client stories</a><a href="#ask">Questions</a><a class="btn" href="#summit">Start the climb</a></nav></div></header>
+<div class="gauge" aria-hidden="true"><div><span>Search position</span><b id="pos">#100</b></div></div>
+<main id="top">
+<section class="hero"><svg class="scene" id="scene" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMax slice" aria-hidden="true"></svg>
+<div class="w"><h1>The way up starts here</h1><p>Search engines and AI tools decide who gets seen. We are the marketing team that walks you up, one useful step at a time.</p><a class="btn" href="#summit">Start the climb</a></div></section>
+<section class="trail" id="trail"><div class="w"><h2>Five camps between you and the top</h2><div class="camps" id="camps"></div></div></section>
+<section class="kit" id="kit"><div class="w"><div class="side"><h2>What we carry for you</h2><p>Take the whole kit or just the one thing you are missing. Open any line to see what is inside.</p><a class="btn" href="#summit">Ask what you need</a></div><div id="kits"></div></div></section>
+<section class="post" id="post"><div class="w"><h2>Postcards from clients</h2><p>Sample cards for now. Your real client stories and numbers go here once you share them.</p><div class="cards" id="cards"></div></div></section>
+<section class="ask" id="ask"><div class="w"><h2>Before you set off</h2><dl id="faq"></dl></div></section>
+<section class="sum" id="summit"><div class="w"><div class="l"><h2>Nice view from up here</h2><p>Tell us where you are today. We will reply with the first few steps we would take.</p></div><form data-form="Start the climb"></form></div><svg class="peak" id="peak" viewBox="0 0 1600 420" preserveAspectRatio="xMidYMax slice" aria-hidden="true"></svg></section>
+</main>
+<footer><div class="w"><a class="logo" href="#top"><i></i>Your Brand</a><span>hello@example.com</span><span>+91 00000 00000</span><a href="#top">Privacy Policy</a><span>© 2026 Your Brand</span></div></footer>
+<script src="assets/base.js"></script>
+<script>
+/* hills are drawn by code, there are no image files */
+const ridge=(seed,y,amp,step,W=1600,H=900)=>{const r=rng(seed);let pts=[[-80,y],[W+80,y]],a=amp;while(pts[1][0]-pts[0][0]>step){const n=[];pts.forEach((p,i)=>{n.push(p);const q=pts[i+1];if(q)n.push([(p[0]+q[0])/2,(p[1]+q[1])/2+(r()-.5)*a])});pts=n;a*=.56}return`M-80 ${H+60}L`+pts.map(p=>p[0].toFixed(0)+' '+p[1].toFixed(0)).join('L')+`L${W+80} ${H+60}z`};
+const rr=rng(11);
+const stars=Array.from({length:70},()=>`<circle cx="${rr()*1600|0}" cy="${rr()*330|0}" r="${(.6+rr()*1.3).toFixed(1)}" opacity="${(.2+rr()*.6).toFixed(2)}"/>`).join('');
+const pine=(x,y,s)=>`<path d="M${x} ${y-46*s}l${11*s} ${20*s}h${-5*s}l${10*s} ${18*s}h${-32*s}l${10*s} ${-18*s}h${-5*s}z"/>`;
+const pines=(seed,y,n,s0)=>{const r=rng(seed);return Array.from({length:n},()=>pine(r()*1700-50,y+r()*50,s0*(.7+r()*.7))).join('')};
+$('#scene').innerHTML=`<defs><radialGradient id="sg"><stop offset=".2" stop-color="#FFD9C6"/><stop offset=".3" stop-color="#FF9D74" stop-opacity=".55"/><stop offset="1" stop-color="#FF8A5B" stop-opacity="0"/></radialGradient><linearGradient id="mi" x2="0" y2="1"><stop stop-color="#FFE3D6" stop-opacity="0"/><stop offset="1" stop-color="#FFC4A8" stop-opacity=".55"/></linearGradient></defs>
+<g fill="#fff" data-d=".1">${stars}</g><g data-d=".62"><circle cx="1330" cy="500" r="330" fill="url(#sg)"/></g>
+<g data-d=".5"><path d="${ridge(5,590,190,26)}" fill="#B66A50"/><path d="${ridge(9,650,170,26)}" fill="#8A5A4E"/></g>
+<g data-d=".34"><path fill="#24424E" d="M560 920L700 742 758 700 806 640 866 602 912 520 968 470 1000 398 1046 356 1072 298 1108 262 1140 306 1168 326 1196 392 1246 428 1276 500 1338 540 1378 612 1452 664 1506 742 1640 820V940z"/>
+<path fill="#E9835C" d="M1108 262L1140 306 1168 326 1196 392 1246 428 1276 500 1338 540 1378 612 1452 664 1506 742 1640 820V940H1180L1236 800 1190 700 1214 610 1150 520 1166 430 1118 350z"/>
+<path fill="#FFB596" d="M1108 262L1140 306 1168 326 1196 392 1174 384 1160 412 1140 372 1118 350z"/><path fill="#C9673F" d="M1214 610L1276 640 1300 720 1380 780 1400 920H1180L1236 800 1190 700z"/>
+<path fill="#DDE8EC" d="M1108 262L1072 298 1046 356 1064 350 1076 382 1096 352 1112 384 1118 350z"/><path fill="#1A3541" d="M968 470L1030 520 1010 600 1084 660 1050 760 1110 920H560L700 742 806 640 912 520z"/>
+<path class="route" pathLength="1" fill="none" stroke="#FF8A5B" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" d="M800 860C900 820 1010 830 1000 780S850 730 880 690 1060 690 1050 640 940 610 960 570 1100 560 1092 510 1010 480 1030 440 1106 420 1100 380 1084 320 1108 266"/><path d="M1108 264V196" stroke="#fff" stroke-width="4"/><path class="flag" fill="#FF8A5B" d="M1110 196l62 17-62 21z"/></g>
+<g data-d=".26" ><path class="mist" d="M-200 690Q200 640 600 700T1300 680 1900 700V900H-200z" fill="url(#mi)"/></g>
+<g data-d=".16"><path d="${ridge(21,770,150,24)}" fill="#184A5B"/></g><g data-d=".06" fill="#0F323F"><path d="${ridge(33,838,90,24)}"/>${pines(4,846,34,.8)}</g><g fill="#0C2A36"><path d="${ridge(47,884,50,24)}"/>${pines(8,892,44,1.25)}</g>`;
+const fit=()=>$('#scene').setAttribute('viewBox',innerWidth<=900&&innerWidth<innerHeight?'690 -400 640 1300':'0 0 1600 900');fit();addEventListener('resize',fit);
+const gs=$$('#scene g[data-d]');
+$('#camps').innerHTML='<svg aria-hidden="true"><path id="p0" fill="none" stroke="#3B6677" stroke-width="4" stroke-dasharray="3 13" stroke-linecap="round"/><path id="p1" fill="none" stroke="#FF8A5B" stroke-width="5" stroke-linecap="round"/><circle id="dot" r="11" fill="#fff" stroke="#FF8A5B" stroke-width="6"/></svg>'+ST.map((s,i)=>`<article class="camp"><svg class="tent" viewBox="0 0 104 70" aria-hidden="true">${i<4?'<path class="lit" fill="#FF8A5B" d="M40 4L4 66h72z"/><path fill="#DDE8EC" d="M40 4l60 62H76z"/><path fill="#0C2A36" d="M40 24l12 42H28z"/>':'<path d="M30 68V4" stroke="#DDE8EC" stroke-width="5"/><path class="lit" fill="#FF8A5B" d="M32 4l62 18-62 20z"/>'}</svg><h3>${s[0]}</h3><p>${s[1]}</p></article>`).join('');
+$('#kits').innerHTML=SV.map((s,i)=>`<details name="kit"${i?'':' open'}><summary>${s.n}<i></i></summary><div class="in"><h3>${s.t}</h3><p>${s.d}</p><ul>${s.l.map(x=>`<li>${x}</li>`).join('')}</ul></div></details>`).join('');
+const cs=[['#FF8A5B','#FFF0E9','#B4441A','#0C2A36'],['#123B4A','#FF8A5B','#184A5B','#0C2A36'],['#DDE8EC','#DE5E2B','#7FA0AC','#123B4A']];
+$('#cards').innerHTML=cs.map((c,i)=>`<article class="card"><svg viewBox="0 0 400 270" aria-hidden="true"><path fill="${c[0]}" d="M0 0h400v270H0z"/><circle cx="${[280,110,250][i]}" cy="${[104,90,120][i]}" r="46" fill="${c[1]}"/><path fill="${c[2]}" d="${ridge(60+i*7,170,150,14,400,270)}"/><path fill="${c[3]}" d="${ridge(91+i*5,222,70,14,400,270)}"/></svg><h3>Client story ${i+1}</h3><p>Who they are, what they needed and what we did, in two or three lines.</p><b>+00%</b><p>What was measured, and when</p></article>`).join('');
+$('#faq').innerHTML=FQ.map(f=>`<div><dt>${f[0]}</dt><dd>${f[1]}</dd></div>`).join('');
+$('#peak').innerHTML=`<g fill="#fff" opacity=".55">${[[200,250,220],[520,280,260],[1500,250,260]].map(e=>`<ellipse cx="${e[0]}" cy="${e[1]}" rx="${e[2]}" ry="34"/>`).join('')}</g><path fill="#E9835C" d="${ridge(71,330,130,24,1600,420)}"/><path fill="#184A5B" d="M280 440L400 350 452 330 520 236 560 214 610 130 650 210 700 236 760 320 830 350 960 440z"/><path fill="#DDE8EC" d="M610 130l40 80 14 8-26 26-22-18-24 26-32-38 50-84z"/><path d="M610 130V54" stroke="#0C2A36" stroke-width="5"/><path fill="#fff" d="M612 54l70 19-70 23z"/><path fill="#0C2A36" d="${ridge(83,396,46,24,1600,420)}"/>`;
+let len=0,cy=[];const build=()=>{const box=$('#camps'),W=box.clientWidth,sm=innerWidth<=900,pts=$$('.camp').map((c,i)=>[sm?18:(i%2?W*.58-60:W*.42+30),c.offsetTop+60]);cy=pts.map(p=>p[1]);let d=`M${pts[0]}`;for(let i=1;i<pts.length;i++){const a=pts[i-1],b=pts[i],m=(a[1]+b[1])/2,k=sm?(i%2?26:-14):0;d+=`C${a[0]+k} ${m} ${b[0]+k} ${m} ${b}`}$('#p0').setAttribute('d',d);const p=$('#p1');p.setAttribute('d',d);len=p.getTotalLength();p.style.strokeDasharray=len};
+build();addEventListener('resize',build);addEventListener('load',build);document.fonts.ready.then(build);
+let mx=0;const par=()=>gs.forEach(g=>{const d=+g.dataset.d;g.style.transform=`translate(${mx*d*-60}px,${Math.min(scrollY,1100)*d}px)`});
+if(!calm)addEventListener('pointermove',e=>{if(e.pointerType==='mouse'&&scrollY<innerHeight){mx=e.clientX/innerWidth-.5;par()}});
+onScroll(y=>{if(!calm)par();const t=clamp(y/(document.documentElement.scrollHeight-innerHeight));$('#pos').textContent='#'+Math.round(100-99*t);$('.gauge').style.setProperty('--p',t);$('.gauge').classList.toggle('mv',y>innerHeight*.7);
+const top=$('#camps').getBoundingClientRect().top,c=innerHeight*.62-top,q=clamp((c-cy[0])/(cy.at(-1)-cy[0]));$('#p1').style.strokeDashoffset=len*(1-q);const pt=$('#p1').getPointAtLength(len*q);$('#dot').setAttribute('cx',pt.x);$('#dot').setAttribute('cy',pt.y);$$('.camp').forEach((e,i)=>e.classList.toggle('on',pt.y>=cy[i]-6))});
+</script></body></html>

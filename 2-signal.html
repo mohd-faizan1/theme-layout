@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Your Brand | Signal</title>
+<meta name="description" content="SEO, AI search and digital marketing services.">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/base.css">
+<style>
+body{background:var(--deep);color:#fff}
+#gl{position:fixed;inset:0;width:100%;height:100%;z-index:0}
+h1,h2{font-weight:300;letter-spacing:-.045em;line-height:1.02}h1 b,h2 b{font-weight:600}h3{font-weight:500;letter-spacing:-.02em;line-height:1.2}
+main,footer{position:relative;z-index:1}
+.top{position:fixed;inset:0 0 auto;z-index:60;display:flex;justify-content:space-between;align-items:center;padding:24px clamp(20px,4vw,60px)}.mb{min-height:48px;padding:0 24px;border-radius:99px;background:#fff;color:var(--deep);font-weight:600;transition:background .2s}.mb:hover{background:var(--acc)}
+.top .logo{background:var(--deep);border-radius:99px;padding:8px 20px 8px 10px;margin-left:-10px;transition:background .3s}.menu-open .top .logo{background:none}
+.over{position:fixed;inset:0;z-index:50;background:var(--acc);color:var(--deep);display:flex;flex-direction:column;justify-content:center;padding:90px clamp(20px,8vw,130px) 40px;clip-path:circle(0 at calc(100% - 80px) 48px);visibility:hidden;transition:clip-path .6s cubic-bezier(.7,0,.2,1),visibility .6s;overflow:auto}.over.open{clip-path:circle(150% at calc(100% - 80px) 48px);visibility:visible}.over a{font-size:clamp(36px,8.4vh,88px);font-weight:300;letter-spacing:-.045em;line-height:1.16;width:fit-content;transition:translate .25s}.over a:hover{translate:22px 0;font-weight:600}.menu-open .top .logo{color:var(--deep)}
+.rail{position:fixed;left:clamp(20px,4vw,60px);bottom:34px;z-index:0;display:flex;gap:7px}.rail i{width:26px;height:3px;border-radius:3px;background:#ffffff40;transition:.35s}.rail i.on{width:54px;background:var(--acc)}
+.sc{min-height:100svh;display:flex;align-items:center;padding:120px clamp(20px,8vw,130px)}.sc>div{width:min(560px,46vw)}.sc.r{justify-content:flex-end}
+.sc h1{font-size:clamp(46px,6.8vw,112px)}.sc.h>div{width:min(860px,60vw)}.sc h2{font-size:clamp(40px,5.2vw,82px)}.sc h3{font-size:26px;margin-top:22px;color:var(--acc)}.sc p{margin:18px 0 0;font-size:18px;color:var(--on);max-width:30em}.sc .btn{margin-top:32px}.sc ul{display:grid;grid-template-columns:1fr 1fr;gap:0 26px;margin-top:26px}.sc li{border-top:1px solid #ffffff3d;padding:12px 0;font-size:16px}
+.flow{padding:160px clamp(20px,8vw,130px)}.flow h2{font-size:clamp(40px,5.2vw,82px);max-width:11em}
+.st{margin-top:70px;display:grid;grid-template-columns:repeat(5,1fr);align-items:end}.st li{background:#123b4acc;padding:26px 24px 30px;border-top:3px solid var(--acc);min-height:calc(230px + var(--i)*46px)}.st li:nth-child(even){background:#184a5bcc}.st h3{font-size:27px}.st p{margin-top:12px;font-size:16px;color:var(--on)}
+.say{display:grid;grid-template-columns:1.5fr 1fr;gap:22px;margin-top:60px}.say blockquote{margin:0;background:#fff;color:var(--ink);border-radius:26px;padding:44px;display:flex;flex-direction:column;justify-content:space-between;gap:50px;grid-row:span 2;font-size:clamp(23px,2.3vw,34px);line-height:1.32;letter-spacing:-.02em}.say blockquote+div,.say blockquote+div+div{background:var(--acc);color:var(--deep);border-radius:26px;padding:34px}.say blockquote+div+div{background:#184a5be6;color:#fff}.say b{font-size:62px;font-weight:300;letter-spacing:-.05em;line-height:1}.say cite{font:500 16px Poppins;letter-spacing:0;color:var(--mut)}
+.fq{background:var(--pale);color:var(--ink)}.fq .g{display:grid;grid-template-columns:1fr 1fr;gap:0 70px;margin-top:50px}.fq details{border-top:1px solid #123b4a40}.fq summary{cursor:pointer;list-style:none;padding:22px 34px 22px 0;font-size:20px;font-weight:500;position:relative}.fq summary::-webkit-details-marker{display:none}.fq summary:after{content:"+";position:absolute;right:4px;top:14px;font-size:30px;font-weight:300;color:var(--acc-t)}.fq [open] summary:after{content:"–"}.fq details p{padding:0 30px 24px 0;color:var(--mut)}
+.end{min-height:100svh;padding:140px 20px;display:grid;place-items:center;text-align:center}.end h2{font-size:clamp(44px,6.4vw,104px)}.end form{width:min(620px,100%);margin:46px auto 0;text-align:left;--fbg:#0c2a36b0}
+footer{display:flex;flex-wrap:wrap;gap:14px 36px;justify-content:space-between;padding:30px clamp(20px,4vw,60px) 80px;font-size:15px;color:var(--on);background:var(--deep)}
+@media(max-width:900px){.sc,.sc.r{align-items:flex-end;padding:46svh 22px 90px;justify-content:start}.sc>div,.sc.h>div{width:100%}.sc p{font-size:16.5px}.sc.h{padding-top:40svh}.flow{padding:90px 22px}.st{grid-template-columns:1fr}.st li{min-height:0!important;margin-left:calc(var(--i)*12px)}.say,.fq .g{grid-template-columns:1fr}.say blockquote{padding:28px}.rail{display:none}.top{padding:16px 20px;background:linear-gradient(#0c2a36d9,#0c2a3600)}.menu-open .top{background:none}}
+</style></head><body>
+<a class="skip" href="#start">Skip to content</a>
+<canvas id="gl" aria-hidden="true"></canvas>
+<header class="top"><a class="logo" href="#start"><i></i>Your Brand</a><button class="mb" data-menu="over">Menu</button></header>
+<nav class="over" id="over" aria-label="Main"><a href="#s0">Services</a><a href="#how">How we work</a><a href="#proof">Client stories</a><a href="#faq">Questions</a><a href="#talk">Contact</a></nav>
+<div class="rail" id="rail" aria-hidden="true"></div>
+<main id="start">
+<section class="sc h" data-shape="globe" data-side="1"><div><h1>Out of all the noise, <b>be the signal</b></h1><p>Millions of pages say the same thing. We help search engines, AI tools and real people pick yours out.</p><a class="btn" href="#talk">Talk to us</a></div></section>
+<div id="svc"></div>
+<section class="flow" id="how" data-shape="wave" data-side="0"><h2>Five steps, <b>each one builds on the last</b></h2><ol class="st" id="st"></ol></section>
+<section class="flow" id="proof" data-shape="wave" data-side="0"><h2>In our clients’ <b>own words</b></h2><div class="say"><blockquote>A client’s quote goes here. Three or four lines work best: what they needed, what the team did, and what is different now.<cite>Client name, company</cite></blockquote><div><b>+00%</b><p>A real result, with what was measured and over how long.</p></div><div><b>00+</b><p>Clients, projects or years. Your own true number.</p></div></div></section>
+<section class="flow fq" id="faq"><h2>Good things <b>to ask first</b></h2><div class="g" id="fq"></div></section>
+<section class="end" id="talk" data-shape="ring" data-side="0"><div><h2>Now, <b>send us yours</b></h2><form data-form="Send the signal"></form></div></section>
+</main>
+<footer><span>© 2026 Your Brand</span><span>hello@example.com</span><span>+91 00000 00000</span><a href="#start">Privacy Policy</a></footer>
+<script src="assets/base.js"></script>
+<script>
+const shp={seo:'lens',ai:'bubble',ads:'bars',links:'chain',web:'code',wl:'mask'};
+$('#svc').innerHTML=SV.map((s,i)=>`<section class="sc ${i%2?'':'r'}" id="s${i}" data-shape="${shp[s.k]}" data-side="${i%2?1:-1}"><div><h2>${s.n}</h2><h3>${s.t}</h3><p>${s.d}</p><ul>${s.l.map(x=>`<li>${x}</li>`).join('')}</ul></div></section>`).join('');
+$('#st').innerHTML=ST.map((s,i)=>`<li style="--i:${i}"><h3>${s[0]}</h3><p>${s[1]}</p></li>`).join('');
+$('#fq').innerHTML=FQ.map(f=>`<details><summary>${f[0]}</summary><p>${f[1]}</p></details>`).join('');
+/* 3D points: every shape is maths, not a picture or video */
+const N=innerWidth<900?8000:15000,T=Math.PI*2;
+const mk=fn=>{const r=rng(77),o=new Float32Array(N*3);for(let i=0;i<N;i++){const p=fn(r,i/N,i);o[i*3]=p[0];o[i*3+1]=p[1];o[i*3+2]=p[2]}return o};
+const tube=(a,b,w,r)=>{const t=r(),q=r()*T;return[lerp(a[0],b[0],t)+Math.cos(q)*w,lerp(a[1],b[1],t)+Math.cos(q)*w*.7,lerp(a[2]||0,b[2]||0,t)+Math.sin(q)*w]};
+const poly=(ps,w,r)=>{const L=ps.slice(1).map((p,i)=>Math.hypot(p[0]-ps[i][0],p[1]-ps[i][1]));let q=r()*L.reduce((a,b)=>a+b),i=0;while(q>L[i]&&i<L.length-1)q-=L[i++];return tube(ps[i],ps[i+1],w,r)};
+const torus=(R,w,r)=>{const a=r()*T,b=r()*T;return[(R+Math.cos(b)*w)*Math.cos(a),(R+Math.cos(b)*w)*Math.sin(a),Math.sin(b)*w]};
+const SH={
+globe:mk((r,u,i)=>{if(u>.8){const a=r()*T,R=1.35+r()*.3;return[Math.cos(a)*R,Math.sin(a)*R*.28+(r()-.5)*.02,Math.sin(a)*R]}const y=1-2*((i+.5)/(N*.8)),k=Math.sqrt(1-y*y),a=i*2.39996,b=1;return[Math.cos(a)*k*b,y*b,Math.sin(a)*k*b]}),
+lens:mk((r,u)=>{if(u<.55){const p=torus(.68,.075,r);return[p[0]-.22,p[1]+.24,p[2]]}if(u<.85)return tube([.3,-.28],[.98,-.96],.105,r);const a=r()*T,q=Math.sqrt(r())*.6;return[Math.cos(a)*q-.22,Math.sin(a)*q+.24,Math.cos(q*2.4)*.16]}),
+bubble:mk((r,u)=>{if(u<.2){const k=Math.floor(r()*3)-1,a=r()*T,z=r()*2-1,s=Math.sqrt(1-z*z)*.13;return[k*.42+Math.cos(a)*s,.16+Math.sin(a)*s,z*.13+.12]}if(u<.3)return poly([[-.62,-.44],[-.72,-.88],[-.2,-.46]],.04,r);const a=r()*T,c=Math.cos(a),s=Math.sin(a),f=u<.72?1:Math.sqrt(r()),e=.42;return[Math.sign(c)*Math.abs(c)**e*1.05*f,.16+Math.sign(s)*Math.abs(s)**e*.66*f,(r()-.5)*(f===1?.26:.02)-(f===1?0:.13)]}),
+bars:mk((r,u)=>{if(u>.82)return poly([[-1,-.25],[-.4,.15],[0,.05],[.95,1],[.6,.98],[.95,1],[.93,.66]],.03,r);const k=Math.floor(r()*5),h=.35+k*.3,x=-.92+k*.44,f=Math.floor(r()*3);let a=r()*.3,b=r()*h,c=r()*.3;if(f===0)a=r()<.5?0:.3;if(f===1)c=r()<.5?0:.3;if(f===2)b=r()<.5?0:h;return[x+a,b-1,c-.15]}),
+chain:mk((r,u)=>{const R=.32,h=.36,w=.1,b=r()*T,L=2*h+Math.PI*R,o=R+Math.cos(b)*w,z=Math.sin(b)*w;let q=r()*L,x,y;const s=r()<.5?-1:1;if(q<2*h){x=q-h;y=o}else{const a=(q-2*h)/R;x=h+Math.sin(a)*o;y=Math.cos(a)*o}x*=s;y*=s;const k=u<.5?-1:1,t=k*.55,Y=y*Math.cos(t)-z*Math.sin(t),Z=y*Math.sin(t)+z*Math.cos(t);x+=k*.46;return[x*.86-Y*.5,x*.5+Y*.86,Z]}),
+code:mk((r,u)=>u<.36?poly([[-.55,.62],[-1.12,0],[-.55,-.62]],.075,r):u<.72?poly([[.55,.62],[1.12,0],[.55,-.62]],.075,r):poly([[.2,.8],[-.2,-.8]],.075,r)),
+mask:mk((r,u)=>{/* a gift box: your name on it */const S=.72;if(u>.8){const a=r()*T,b=r()*T,k=r()<.5?1:-1,q=1+Math.cos(b)*.13,x=Math.cos(a)*.3*q,y=Math.sin(a)*.15*q;return[k*(.29+x*.9-y*.35),S+.2+y*.9+x*.35,Math.sin(b)*.05]}if(u>.55){const q=(r()-.5)*.24,t=r()*2-1;return r()<.5?[q,t*S,r()<.5?S:-S]:(r()<.5?[t*S,q,r()<.5?S:-S]:[r()<.5?S:-S,t*S,q])}const f=Math.floor(r()*3),v=[r()*2-1,r()*2-1,r()*2-1];v[f]=v[f]<0?-1:1;const e=(f+1+Math.floor(r()*2))%3;if(r()<.55)v[e]=v[e]<0?-1:1;return v.map(x=>x*S)}),
+wave:mk((r)=>{const x=(r()-.5)*7,z=(r()-.5)*4.4;return[x,-.62+Math.sin(x*1.5+z)*.17+Math.cos(z*2.1)*.13,z]}),
+ring:mk((r,u)=>{const a=r()*T,R=1.55+(r()+r()-1)*.32;return[Math.cos(a)*R*1.25,Math.sin(a)*R*.86,(r()-.5)*.5]})};
+const cv=$('#gl'),gl=cv.getContext('webgl',{alpha:true,antialias:false,premultipliedAlpha:false});
+const secs=$$('[data-shape]');$('#rail').innerHTML=secs.map(()=>'<i></i>').join('');
+if(gl){
+const sh=(t,s)=>{const o=gl.createShader(t);gl.shaderSource(o,s);gl.compileShader(o);if(!gl.getShaderParameter(o,gl.COMPILE_STATUS))console.error(gl.getShaderInfoLog(o));return o};
+const pr=gl.createProgram();gl.attachShader(pr,sh(gl.VERTEX_SHADER,`attribute vec3 a,b;attribute float s;uniform float t,tm,asp,sc,dpr,near;uniform vec2 rot,off;varying float c,al;
+void main(){float k=clamp(t*1.5-s*.5,0.,1.);k=k*k*(3.-2.*k);vec3 p=mix(a,b,k);float w=sin(k*3.14159);p+=vec3(sin(s*917.+tm*.4),cos(s*571.+tm*.3),sin(s*331.))*w*.55;p+=.012*vec3(sin(tm+s*80.),cos(tm*1.2+s*60.),0.);
+float cy=cos(rot.x),sy=sin(rot.x),cx=cos(rot.y),sx=sin(rot.y);p.xz=mat2(cy,-sy,sy,cy)*p.xz;p.yz=mat2(cx,-sx,sx,cx)*p.yz;
+float z=3.4-p.z;vec2 q=p.xy*sc*2.5/z;gl_Position=vec4(q.x/asp+off.x,q.y+off.y,0.,1.);if(z<.4)gl_Position=vec4(9.);gl_PointSize=clamp((1.7+fract(s*37.)*2.9)*dpr*3.1/z,1.,9.*dpr);c=step(.5+p.y*.28+p.x*.12,fract(s*13.7));al=clamp(1.35-(z-2.4)*.45,.16,1.);}`));
+gl.attachShader(pr,sh(gl.FRAGMENT_SHADER,`precision mediump float;varying float c,al;uniform float dim;void main(){float d=length(gl_PointCoord-.5);if(d>.5)discard;gl_FragColor=vec4(mix(vec3(.72,.87,.92),vec3(1.,.541,.357),c),al*dim*smoothstep(.5,.25,d));}`));
+gl.linkProgram(pr);gl.useProgram(pr);const U=n=>gl.getUniformLocation(pr,n),u={};['t','tm','asp','sc','dpr','rot','off','dim'].forEach(n=>u[n]=U(n));
+const buf=d=>{const b=gl.createBuffer();gl.bindBuffer(gl.ARRAY_BUFFER,b);gl.bufferData(gl.ARRAY_BUFFER,d,gl.STATIC_DRAW);return b};const B={};for(const k in SH)B[k]=buf(SH[k]);const r0=rng(5),sb=buf(Float32Array.from({length:N},r0));
+const at=(n,b,z)=>{const l=gl.getAttribLocation(pr,n);gl.bindBuffer(gl.ARRAY_BUFFER,b);gl.enableVertexAttribArray(l);gl.vertexAttribPointer(l,z,gl.FLOAT,false,0,0)};at('s',sb,1);gl.enable(gl.BLEND);gl.blendFunc(gl.SRC_ALPHA,gl.ONE_MINUS_SRC_ALPHA);
+let W,H,D;const size=()=>{D=Math.min(devicePixelRatio||1,2);W=innerWidth;H=innerHeight;cv.width=W*D;cv.height=H*D;gl.viewport(0,0,cv.width,cv.height)};size();addEventListener('resize',size);
+let mx=0,my=0,rx=0,ry=0;addEventListener('pointermove',e=>{mx=e.clientX/W-.5;my=e.clientY/H-.5});
+const frame=ms=>{const tm=calm?0:ms/1000,mid=H/2,c=secs.map(s=>{const r=s.getBoundingClientRect();return[Math.min(r.top+r.height/2,Math.max(r.top+H/2,Math.min(mid,r.bottom-H/2))),s]});
+let i=0;while(i<c.length-1&&c[i+1][0]<=mid)i++;const A=c[i],Z=c[Math.min(i+1,c.length-1)],f=A===Z?0:clamp((mid-A[0])/(Z[0]-A[0])),t=clamp((f-.2)/.6),e=t*t*(3-2*t),sm=W<900;
+const g=s=>{const d=s.dataset.shape,sd=+s.dataset.side;return{x:sm?0:sd*.46,y:sm&&d!=='wave'&&d!=='ring'?.42:0,s:sm?(d==='wave'?.8:d==='ring'?.62:.5):(d==='globe'?.78:d==='ring'?.92:d==='wave'?1:.72),d:d==='wave'?.55:d==='ring'?.7:1}},a=g(A[1]),b=g(Z[1]);
+at('a',B[A[1].dataset.shape],3);at('b',B[Z[1].dataset.shape],3);rx+=(mx-rx)*.05;ry+=(my-ry)*.05;
+gl.uniform1f(u.t,t);gl.uniform1f(u.tm,tm);gl.uniform1f(u.asp,W/H);gl.uniform1f(u.dpr,D);gl.uniform1f(u.sc,lerp(a.s,b.s,e));gl.uniform1f(u.dim,lerp(a.d,b.d,e));gl.uniform2f(u.off,lerp(a.x,b.x,e),lerp(a.y,b.y,e));gl.uniform2f(u.rot,Math.sin(tm*.35)*.42+rx*.9,.12+ry*.5);
+gl.clearColor(0,0,0,0);gl.clear(gl.COLOR_BUFFER_BIT);gl.drawArrays(gl.POINTS,0,N);const on=e>.5?Math.min(i+1,c.length-1):i;$$('#rail i').forEach((x,j)=>x.classList.toggle('on',j===on));if(!calm)requestAnimationFrame(frame)};
+requestAnimationFrame(frame);if(calm)addEventListener('scroll',()=>requestAnimationFrame(frame),{passive:true})}
+</script></body></html>
